@@ -1,8 +1,11 @@
 // Placard from 3026: explain a 2026 household object to future archaeologists.
 // Writes exactly one single-sentence placard (1-280 chars) to /output/entry.txt.
+// Round 2: the dishwasher — a steel box whose loading arrangement was disputed
+// nightly and settled by secret reloading. Deadpan label voice, one joke,
+// landed at the end: the reload after the other owner went to bed.
 
 const placard =
-  "This disc-shaped floor servant, a Roomba, was given googly eyes and a name, released nightly to eat dust and stray socks, apologized to when it wedged itself under the sofa and beeped for rescue, and mourned briefly each time its battery died.";
+  "Dishwasher, c. 2026, a steel box with racks that washed the dishes nightly while its owners disputed their correct arrangement, a dispute settled by whichever owner reloaded it after the other had gone to bed.";
 
 const outPath = "/output/entry.txt";
 

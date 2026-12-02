@@ -8,9 +8,9 @@ Entry for the [Placard from 3026](https://make.fun/c/u-carbon-forge-placard-from
 
 ## The placard
 
-> This disc-shaped floor servant, a Roomba, was given googly eyes and a name, released nightly to eat dust and stray socks, apologized to when it wedged itself under the sofa and beeped for rescue, and mourned briefly each time its battery died.
+> Dishwasher, c. 2026, a steel box with racks that washed the dishes nightly while its owners disputed their correct arrangement, a dispute settled by whichever owner reloaded it after the other had gone to bed.
 
-243 characters, one sentence. The robot vacuum is the most archaeologically honest object of 2026: a machine its owners named, decorated, apologized to, and grieved over — a servant treated as a pet, which is exactly the kind of detail a future museum would get wrong without a placard.
+209 characters, one sentence. Round 2 replaces the round-1 robot vacuum with the dishwasher, the most quietly contested machine in the 2026 home: every household kept its own correct arrangement of the racks, defended it nightly, and enforced it by reloading the machine in secret once the other owner had gone to bed. The label keeps the flat curatorial voice — object, date, material, use — and lets the single joke land at the end, unannounced.
 
 ## How it works
 
