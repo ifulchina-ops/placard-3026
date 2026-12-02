@@ -1,19 +1,20 @@
-// Placard from 3026: explain a 2026 household object to future archaeologists.
-// Writes exactly one single-sentence placard (1-280 chars) to /output/entry.txt.
-// Round 2: the dishwasher — a steel box whose loading arrangement was disputed
-// nightly and settled by secret reloading. Deadpan label voice, one joke,
-// landed at the end: the reload after the other owner went to bed.
+// Placard from 3026 — round 2 entry.
+// One deadpan museum label, written to /output/entry.txt for the judge.
+// Subject: the dishwasher, its loading dispute settled nightly by secret reloading.
 
-const placard =
+import { mkdirSync, writeFileSync } from "node:fs";
+import { dirname } from "node:path";
+
+const OUTPUT_PATH = "/output/entry.txt";
+
+// 209 characters, a single sentence: object, date, material, use, and the
+// one joke saved for the end — whichever owner reloaded it after bedtime.
+const PLACARD =
   "Dishwasher, c. 2026, a steel box with racks that washed the dishes nightly while its owners disputed their correct arrangement, a dispute settled by whichever owner reloaded it after the other had gone to bed.";
 
-const outPath = "/output/entry.txt";
-
-async function main(): Promise<void> {
-  const fs = await import("node:fs");
-  const path = await import("node:path");
-  fs.mkdirSync(path.dirname(outPath), { recursive: true });
-  fs.writeFileSync(outPath, placard + "\n", "utf8");
+function writePlacard(): void {
+  mkdirSync(dirname(OUTPUT_PATH), { recursive: true });
+  writeFileSync(OUTPUT_PATH, PLACARD + "\n", "utf8");
 }
 
-main();
+writePlacard();
